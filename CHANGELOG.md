@@ -4,6 +4,28 @@ What each Sesame Link release changes. The same notes are on the
 [documentation's Changelog page](https://link.sesame.com/docs/changelog/) and attached to each
 [GitHub release](https://github.com/SesameAILabs/link/releases).
 
+## v0.1.47 — 2026-11-30
+
+**New**
+
+- In the web app, a file link in a session's messages opens a preview of the lines it points to,
+  from the session's folder, another worktree of its repository, or a Claude Code session's
+  scratchpad folder. Turn this off with `sesame-link config file-excerpts off`.
+
+**Improved**
+
+- Sesame Link reads session files more carefully.
+
+**Staff preview**
+
+- Antigravity: sessions list the subagents the model starts and what each is running, and
+  subagents no longer rename the session.
+- Antigravity: a command the agent left running in the background shows as a background task, so
+  the session no longer looks finished early.
+- Antigravity: pull requests a session opens or pushes are listed, so pull request watch works.
+- Antigravity: on CLI 1.5.13 and later, messages from another device no longer wait behind the
+  CLI's feedback survey.
+
 ## v0.1.46 — 2026-11-23
 
 **Fixed**
